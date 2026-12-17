@@ -56,7 +56,7 @@ A blockchain-based project designed to support secure and transparent certificat
 
 - **GitHub:** [AditiParmar36](https://github.com/AditiParmar36)
 - **LinkedIn:** [Aditi Parmar](https://www.linkedin.com/in/aditi-parmar/)
-- **Email:** [aditiparmar36@gmail.com](mailto:aditiparmar36@gmail.com)
+- **Email:** [aditiparmar36@gmail.com](aditiparmar36@gmail.com)
 
 ## 💜 Portfolio Highlights
 
